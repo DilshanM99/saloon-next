@@ -632,7 +632,7 @@ export default async function AdminDashboard() {
 
 ## Phase 5: DevOps & CI/CD Pipelines
 
-### [ ] Milestone 9: Continuous Integration (CI) with GitHub Actions
+### [x] Milestone 9: Continuous Integration (CI) with GitHub Actions
 Set up automated checks to run linting, type safety checks, and builds on every push or Pull Request to ensure buggy code never gets merged.
 - **Goal**: Create a GitHub Actions workflow configuration file at `.github/workflows/ci.yml` that validates the Next.js build.
 
