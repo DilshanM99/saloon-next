@@ -56,6 +56,8 @@ export default function RootLayout({
         <footer className="border-t border-zinc-900 bg-zinc-950 py-8 text-center text-xs text-zinc-600">
           <p>© 2026 SaloonNext. All rights reserved.</p>
         </footer>
+
+        {/* Test */}
       </body>
     </html>
   );
